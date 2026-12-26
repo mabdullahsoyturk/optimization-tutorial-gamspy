@@ -1,0 +1,76 @@
+{
+  "models/production_planning.py": {
+    "source": "execute_docplex.py",
+    "kind": "executed",
+    "note": "The production plan equals the csv files published in the upstream output folder.",
+    "expected": {
+      "objective": 10183400.0,
+      "production": {
+        "1": 2800.0,
+        "2": 6000.0,
+        "3": 6800.0,
+        "4": 6800.0,
+        "5": 6400.0,
+        "6": 7000.0,
+        "7": 7000.0,
+        "8": 7000.0,
+        "9": 6800.0,
+        "10": 5700.0,
+        "11": 4500.0,
+        "12": 4200.0
+      },
+      "inventory": {
+        "1": 0.0,
+        "2": 2700.0,
+        "3": 5000.0,
+        "4": 5700.0,
+        "5": 7000.0,
+        "6": 5000.0,
+        "7": 2300.0,
+        "8": 1100.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  },
+  "models/production_planning_oo.py": {
+    "source": "execute_oo.py, optimization_model_docplex.py",
+    "kind": "executed",
+    "note": "The production plan equals the csv files published in the upstream output folder.",
+    "expected": {
+      "objective": 10183400.0,
+      "total_holding_cost": 230400.0,
+      "total_production_cost": 9953000.0,
+      "production_variables": [
+        2800.0,
+        6000.0,
+        6800.0,
+        6800.0,
+        6400.0,
+        7000.0,
+        7000.0,
+        7000.0,
+        6800.0,
+        5700.0,
+        4500.0,
+        4200.0
+      ],
+      "inventory_variables": [
+        0.0,
+        2700.0,
+        5000.0,
+        5700.0,
+        7000.0,
+        5000.0,
+        2300.0,
+        1100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

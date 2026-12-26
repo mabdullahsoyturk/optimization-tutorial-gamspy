@@ -1,0 +1,25 @@
+[project]
+name = "optimization-tutorial-gamspy"
+version = "0.1.0"
+description = "GAMSPy translation of Ehsan Khodabandeh's production planning tutorial"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = ["gamspy>=1.31"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist", "ruff"]
+oracle = ["docplex", "cplex", "pandas"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
